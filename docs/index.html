@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2026-11-30 10:25)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2026-11-30 16:26)</div>
         </header>
 
         <div class="controls">
@@ -15547,14 +15547,14 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000105",
-        "completion": "0.00000034",
-        "input_cache_read": "0.00000002"
+        "prompt": "0.0000000356",
+        "completion": "0.0000000815",
+        "input_cache_read": "0.00000003"
       },
       "top_provider": {
         "context_length": 1048576,
         "max_completion_tokens": 131072,
-        "is_moderated": true
+        "is_moderated": false
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -24072,238 +24072,6 @@
       }
     },
     {
-      "id": "z-ai/glm-5.2:batch",
-      "canonical_slug": "z-ai/glm-5.2-20260616",
-      "hugging_face_id": "zai-org/GLM-5.2",
-      "name": "Z.ai: GLM 5.2 (batch)",
-      "created": 1781631930,
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000000322",
-        "completion": "0.000000989",
-        "input_cache_read": "0.000000109"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 0.95,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/z-ai/glm-5.2-20260616/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/batches"
-      ],
-      "benchmarks": {
-        "design_arena": [
-          {
-            "arena": "agents",
-            "category": "agenticgamedev",
-            "elo": 1156,
-            "win_rate": 49.7,
-            "rank": 9
-          },
-          {
-            "arena": "agents",
-            "category": "androidnative",
-            "elo": 1170,
-            "win_rate": 52.8,
-            "rank": 24
-          },
-          {
-            "arena": "agents",
-            "category": "blender3d",
-            "elo": 983,
-            "win_rate": 36.1,
-            "rank": 20
-          },
-          {
-            "arena": "agents",
-            "category": "fullstack",
-            "elo": 1287,
-            "win_rate": 60,
-            "rank": 18
-          },
-          {
-            "arena": "agents",
-            "category": "godotgamedev",
-            "elo": 1142,
-            "win_rate": 40.1,
-            "rank": 19
-          },
-          {
-            "arena": "agents",
-            "category": "htmlslides",
-            "elo": 1076,
-            "win_rate": 49.5,
-            "rank": 15
-          },
-          {
-            "arena": "agents",
-            "category": "mobileapps",
-            "elo": 1153,
-            "win_rate": 47.5,
-            "rank": 34
-          },
-          {
-            "arena": "agents",
-            "category": "pdf",
-            "elo": 1244,
-            "win_rate": 58.7,
-            "rank": 12
-          },
-          {
-            "arena": "agents",
-            "category": "python-pptxslides",
-            "elo": 1158,
-            "win_rate": 48.4,
-            "rank": 18
-          },
-          {
-            "arena": "agents",
-            "category": "spreadsheet",
-            "elo": 1049,
-            "win_rate": 46.1,
-            "rank": 23
-          },
-          {
-            "arena": "agents",
-            "category": "webapps",
-            "elo": 1191,
-            "win_rate": 55.6,
-            "rank": 22
-          },
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1249,
-            "win_rate": 52.6,
-            "rank": 27
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1182,
-            "win_rate": 46.9,
-            "rank": 34
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1327,
-            "win_rate": 50.4,
-            "rank": 29
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1277,
-            "win_rate": 51.6,
-            "rank": 23
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1238,
-            "win_rate": 49,
-            "rank": 37
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1244,
-            "win_rate": 47.1,
-            "rank": 33
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1278,
-            "win_rate": 55.1,
-            "rank": 27
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1325,
-            "win_rate": 49.7,
-            "rank": 27
-          }
-        ],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": 32.1,
-          "strategy_and_ops_index": 30,
-          "legal_index": 28.5,
-          "healthcare_and_medical_index": 28.7,
-          "engineering_index": null,
-          "economics_index": 32.1,
-          "cyber_index": null,
-          "openness_index": 44.4,
-          "multilingual_index": null,
-          "decision_index": null
-        }
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "xhigh",
-          "high",
-          "none"
-        ],
-        "default_effort": "high"
-      }
-    },
-    {
       "id": "moonshotai/kimi-k2.7-code",
       "canonical_slug": "moonshotai/kimi-k2.7-code-20260612",
       "hugging_face_id": "moonshotai/Kimi-K2.7-Code",
@@ -25002,76 +24770,6 @@
           "low"
         ],
         "default_effort": "high"
-      }
-    },
-    {
-      "id": "nvidia/nemotron-3.5-content-safety",
-      "canonical_slug": "nvidia/nemotron-3.5-content-safety-20260604",
-      "hugging_face_id": "nvidia/Nemotron-3.5-Content-Safety",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety",
-      "created": 1780581864,
-      "description": "NVIDIA Nemotron 3.5 Content Safety is a compact 4B-parameter multimodal guardrail model from NVIDIA, fine-tuned from Google Gemma-3-4B. It moderates both inputs to and responses from LLMs and VLMs, accepting...",
-      "context_length": 131072,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000002"
-      },
-      "top_provider": {
-        "context_length": 131072,
-        "max_completion_tokens": 117964,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": "2026-11-30",
-      "links": {
-        "details": "/api/v1/models/nvidia/nemotron-3.5-content-safety-20260604/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true
       }
     },
     {
@@ -30126,7 +29824,7 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000881228",
+        "prompt": "0.000000888188",
         "completion": "0.0000015069",
         "input_cache_read": "0.0000002"
       },
@@ -31183,9 +30881,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000675",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000009",
+        "completion": "0.0000003",
+        "input_cache_read": "0.00000005"
       },
       "top_provider": {
         "context_length": 262144,
@@ -33254,9 +32952,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000085",
-        "completion": "0.000000125",
-        "input_cache_read": "0.0000000765"
+        "prompt": "0.000000074",
+        "completion": "0.000000108",
+        "input_cache_read": "0.000000066"
       },
       "top_provider": {
         "context_length": 262144,
@@ -55481,7 +55179,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'meta', 'x-ai', 'perplexity', 'moonshotai', 'amazon', 'tencent', 'openrouter', 'meta-llama', 'cohere', 'aion-labs', 'inclusionai', 'mongodb', '~openai', 'thinkingmachines', 'sentence-transformers', 'minimax', '~anthropic', 'morph', 'xiaomi', 'sakana', 'upstage', 'baai', 'nex-agi', 'bytedance-seed', 'thedrummer', 'liquid', 'intfloat', '~deepseek', 'rekaai', 'inference-net', 'perceptron', '~z-ai', 'prism-ml', 'moondream', 'particle-ai', 'sao10k', 'thenlper', 'scaledown', '~google', 'relace', 'baidu', 'stepfun', 'mancer', 'nousresearch', 'recursive', 'writer', 'anthracite-org', 'undi95', 'kt', 'reflection', 'cognitivecomputations', 'elorian', '~moonshotai', 'typesafe', 'tngtech', 'radixark', 'fireworks', 'microsoft', 'motif-technologies', 'bytedance', '~unbiased', 'ibm-granite', '~x-ai', 'ricursiveai', 'gryphe'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'meta', 'perplexity', 'x-ai', 'amazon', 'moonshotai', 'tencent', 'cohere', 'openrouter', 'meta-llama', 'aion-labs', 'inclusionai', '~openai', 'mongodb', 'minimax', 'sentence-transformers', 'thinkingmachines', 'morph', 'sakana', 'xiaomi', 'upstage', '~anthropic', 'baai', 'nex-agi', 'liquid', '~deepseek', 'bytedance-seed', 'intfloat', 'thedrummer', 'sao10k', 'scaledown', 'moondream', 'thenlper', 'stepfun', 'inference-net', 'prism-ml', 'perceptron', '~google', 'relace', 'rekaai', 'particle-ai', '~z-ai', 'baidu', 'anthracite-org', 'nousresearch', 'typesafe', 'undi95', '~x-ai', 'reflection', 'fireworks', 'tngtech', '~moonshotai', 'bytedance', 'mancer', '~unbiased', 'writer', 'gryphe', 'elorian', 'radixark', 'kt', 'ibm-granite', 'microsoft', 'ricursiveai', 'cognitivecomputations', 'motif-technologies', 'recursive'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
