@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2026-12-02 00:00)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2026-12-02 06:01)</div>
         </header>
 
         <div class="controls">
@@ -733,6 +733,75 @@
     <script>
         window.openRouterModels = {
   "text": [
+    {
+      "id": "amazon/ergo-1.0",
+      "canonical_slug": "amazon/ergo-1.0-20261201",
+      "hugging_face_id": "Amazon-FMR/Ergo",
+      "name": "Amazon Ergo",
+      "created": 1796147413,
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "context_length": 1048568,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000003",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000003"
+      },
+      "top_provider": {
+        "context_length": 1048568,
+        "max_completion_tokens": 131072,
+        "is_moderated": true
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_k"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/amazon/ergo-1.0-20261201/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "medium"
+      }
+    },
     {
       "id": "scaledown/toolcall:free",
       "canonical_slug": "scaledown/toolcall-20261201",
@@ -5298,85 +5367,6 @@
       }
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "canonical_slug": "particle-ai/particle-1-20261027",
-      "hugging_face_id": null,
-      "name": "Particle AI: Particle-1 (free)",
-      "created": 1793207893,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "max",
-          "xhigh",
-          "high",
-          "medium",
-          "low",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "high"
-      }
-    },
-    {
       "id": "openai/gpt-6.1-terra-pro",
       "canonical_slug": "openai/gpt-6.1-terra-pro-20261026",
       "hugging_face_id": null,
@@ -6249,9 +6239,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -15468,9 +15458,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "input_cache_read": "0.000000042",
+        "prompt": "0.0000007506",
+        "completion": "0.0000022509",
+        "input_cache_read": "0.0000000378",
         "overrides": [
           {
             "utc_start": 0,
@@ -21068,10 +21058,8 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -23305,9 +23293,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
+        "input_cache_read": "0.000000020625",
         "overrides": [
           {
             "utc_start": 0,
@@ -28718,10 +28706,8 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
         "min_p",
-        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -29925,8 +29911,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000083669",
-        "completion": "0.0000015369",
+        "prompt": "0.00000078599",
+        "completion": "0.0000015722",
         "input_cache_read": "0.0000002"
       },
       "top_provider": {
@@ -30982,9 +30968,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.0000003",
-        "input_cache_read": "0.00000005"
+        "prompt": "0.0000000765",
+        "completion": "0.000000255",
+        "input_cache_read": "0.0000000425"
       },
       "top_provider": {
         "context_length": 262144,
@@ -52802,6 +52788,34 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32000,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -52845,6 +52859,34 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32000,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -52888,6 +52930,34 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 128000,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -52931,6 +53001,34 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 128000,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -52974,6 +53072,34 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 128,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53015,6 +53141,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8192,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53056,6 +53207,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8192,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53098,6 +53274,34 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32768,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53140,6 +53344,34 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32768,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53181,6 +53413,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32000,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53223,6 +53480,34 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32000,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53264,6 +53549,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32000,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53305,6 +53615,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32000,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53346,6 +53681,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32000,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53394,6 +53754,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 4096,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53441,6 +53826,43 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8192,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        },
+        {
+          "type": "file"
+        },
+        {
+          "type": "audio"
+        },
+        {
+          "type": "video"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53495,6 +53917,43 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8192,
+              "unit": "token"
+            }
+          }
+        },
+        {
+          "type": "image"
+        },
+        {
+          "type": "file"
+        },
+        {
+          "type": "audio"
+        },
+        {
+          "type": "video"
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53543,6 +54002,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32000,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53591,6 +54075,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32000,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53636,6 +54145,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53681,6 +54215,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53726,6 +54285,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53771,6 +54355,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53816,6 +54425,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53861,6 +54495,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53906,6 +54565,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53951,6 +54635,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -53996,6 +54705,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54041,6 +54775,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54086,6 +54845,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8194,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54131,6 +54915,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54176,6 +54985,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 512,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54221,6 +55055,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8192,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54268,6 +55127,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 20000,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54313,6 +55197,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8192,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54358,6 +55267,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8192,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54403,6 +55337,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8192,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54448,6 +55407,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 8192,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54474,8 +55458,8 @@
         "completion": "0"
       },
       "top_provider": {
-        "context_length": 40960,
-        "max_completion_tokens": 32000,
+        "context_length": 32768,
+        "max_completion_tokens": 0,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -54493,6 +55477,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 40960,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     },
     {
@@ -54520,7 +55529,7 @@
       },
       "top_provider": {
         "context_length": 32768,
-        "max_completion_tokens": null,
+        "max_completion_tokens": 0,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -54538,6 +55547,31 @@
       },
       "endpoints": [
         "/api/v1/embeddings"
+      ],
+      "input_modalities": [
+        {
+          "type": "text",
+          "supported_inputs": {
+            "max_context_length": {
+              "value": 32768,
+              "unit": "token"
+            }
+          }
+        }
+      ],
+      "output_modalities": [
+        {
+          "type": "embeddings",
+          "supported_parameters": {
+            "encoding_format": {
+              "type": "enum",
+              "values": [
+                "float",
+                "base64"
+              ]
+            }
+          }
+        }
       ]
     }
   ],
@@ -54662,7 +55696,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'meta', 'perplexity', 'x-ai', 'amazon', 'moonshotai', 'meta-llama', 'tencent', 'openrouter', 'cohere', 'aion-labs', 'inclusionai', '~openai', 'mongodb', '~google', 'minimax', 'sentence-transformers', 'thinkingmachines', 'sakana', 'xiaomi', '~anthropic', 'morph', 'upstage', 'scaledown', 'baai', 'stepfun', 'bytedance-seed', 'intfloat', 'thedrummer', '~deepseek', 'liquid', 'rekaai', '~moonshotai', 'perceptron', 'relace', '~z-ai', 'baidu', 'thenlper', 'inference-net', 'prism-ml', 'particle-ai', 'ibm-granite', 'kt', 'recursive', 'sao10k', 'fireworks', 'anthracite-org', 'undi95', 'gryphe', 'cognitivecomputations', 'elorian', 'reflection', 'microsoft', 'mancer', 'bytedance', 'typesafe', 'tngtech', 'radixark', 'ricursiveai', '~x-ai', '~unbiased', 'writer', 'motif-technologies', 'nousresearch'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'meta', 'x-ai', 'perplexity', 'amazon', 'moonshotai', 'cohere', 'tencent', 'openrouter', 'meta-llama', 'inclusionai', 'aion-labs', 'thinkingmachines', 'minimax', 'mongodb', '~openai', '~google', 'sentence-transformers', '~anthropic', 'xiaomi', 'sakana', 'upstage', 'morph', 'liquid', 'baai', 'stepfun', 'bytedance-seed', 'scaledown', 'intfloat', '~deepseek', 'thedrummer', 'relace', 'perceptron', 'thenlper', 'inference-net', 'baidu', '~moonshotai', 'prism-ml', '~z-ai', 'rekaai', '~unbiased', 'mancer', 'sao10k', 'tngtech', 'motif-technologies', 'reflection', 'bytedance', 'cognitivecomputations', 'anthracite-org', 'fireworks', 'writer', 'radixark', 'ricursiveai', 'elorian', '~x-ai', 'recursive', 'undi95', 'particle-ai', 'gryphe', 'microsoft', 'typesafe', 'ibm-granite', 'nousresearch', 'kt'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
