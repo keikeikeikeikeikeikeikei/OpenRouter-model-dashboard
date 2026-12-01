@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2026-12-01 12:00)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2026-12-01 18:00)</div>
         </header>
 
         <div class="controls">
@@ -21021,8 +21021,10 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -28669,8 +28671,10 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -30931,9 +30935,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.000000255",
-        "input_cache_read": "0.0000000425"
+        "prompt": "0.00000009",
+        "completion": "0.0000003",
+        "input_cache_read": "0.00000005"
       },
       "top_provider": {
         "context_length": 262144,
@@ -33002,9 +33006,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000082",
-        "completion": "0.000000121",
-        "input_cache_read": "0.000000074"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "top_provider": {
         "context_length": 262144,
@@ -40764,9 +40768,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000017",
+        "completion": "0.00000036",
+        "input_cache_read": "0.00000009"
       },
       "top_provider": {
         "context_length": 131072,
@@ -42424,7 +42428,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": "2024-12-31",
-      "expiration_date": null,
+      "expiration_date": "2026-12-31",
       "links": {
         "details": "/api/v1/models/moonshotai/kimi-k2-0905/endpoints"
       },
@@ -43920,9 +43924,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000017",
+        "completion": "0.00000036",
+        "input_cache_read": "0.00000009"
       },
       "top_provider": {
         "context_length": 131072,
@@ -48037,13 +48041,12 @@
         "instruct_type": "gemma"
       },
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.00000005",
-        "input_cache_read": "0.00000002"
+        "prompt": "0.00000005",
+        "completion": "0.0000001"
       },
       "top_provider": {
         "context_length": 131072,
-        "max_completion_tokens": 117964,
+        "max_completion_tokens": 16384,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -55052,7 +55055,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'meta', 'x-ai', 'perplexity', 'amazon', 'moonshotai', 'openrouter', 'cohere', 'tencent', 'meta-llama', 'inclusionai', 'aion-labs', '~google', '~openai', 'sentence-transformers', 'minimax', 'thinkingmachines', 'mongodb', '~anthropic', 'morph', 'xiaomi', 'sakana', 'upstage', 'bytedance-seed', 'liquid', 'thedrummer', '~deepseek', 'intfloat', 'baai', 'stepfun', '~moonshotai', 'scaledown', 'sao10k', 'prism-ml', 'particle-ai', 'rekaai', 'thenlper', '~z-ai', 'perceptron', 'relace', 'inference-net', 'baidu', 'reflection', 'recursive', 'ibm-granite', 'typesafe', 'undi95', 'cognitivecomputations', 'fireworks', 'motif-technologies', 'gryphe', 'tngtech', 'ricursiveai', 'kt', 'mancer', 'nousresearch', '~x-ai', 'elorian', 'bytedance', 'writer', '~unbiased', 'radixark', 'anthracite-org', 'microsoft'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'meta', 'perplexity', 'x-ai', 'moonshotai', 'amazon', 'cohere', 'openrouter', 'tencent', 'meta-llama', 'inclusionai', 'aion-labs', 'thinkingmachines', 'minimax', 'mongodb', 'sentence-transformers', '~google', '~openai', 'morph', 'upstage', 'sakana', 'xiaomi', '~anthropic', 'baai', 'thedrummer', 'intfloat', 'bytedance-seed', 'liquid', '~deepseek', 'stepfun', 'rekaai', 'prism-ml', 'scaledown', '~z-ai', 'particle-ai', 'perceptron', '~moonshotai', 'sao10k', 'inference-net', 'relace', 'thenlper', 'baidu', 'mancer', 'ricursiveai', 'nousresearch', 'bytedance', 'reflection', 'gryphe', 'cognitivecomputations', 'tngtech', 'microsoft', 'typesafe', '~x-ai', 'motif-technologies', 'ibm-granite', 'writer', 'fireworks', 'recursive', 'kt', 'radixark', 'anthracite-org', 'undi95', 'elorian', '~unbiased'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
