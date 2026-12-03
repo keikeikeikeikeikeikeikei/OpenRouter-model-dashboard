@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2026-12-03 21:31)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2026-12-04 03:57)</div>
         </header>
 
         <div class="controls">
@@ -697,7 +697,7 @@
                                 <option value="0">Any</option>
                                 <option value="128000">125k+</option>
                                 <option value="202752">198k+</option>
-                                <option value="524288">512k+</option>
+                                <option value="1000448">977k+</option>
                                 <option value="1048576">1M+</option>
                                 <option value="1049600">1.0M+</option>
                                 <option value="1999872">1.9M+</option>
@@ -733,6 +733,74 @@
     <script>
         window.openRouterModels = {
   "text": [
+    {
+      "id": "minimax/minimax-m4",
+      "canonical_slug": "minimax/minimax-m4-20261203",
+      "hugging_face_id": "",
+      "name": "MiniMax: MiniMax M4",
+      "created": 1796311489,
+      "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000008",
+        "completion": "0.0000031",
+        "input_cache_read": "0.00000005"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 524288,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/minimax/minimax-m4-20261203/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "max"
+      }
+    },
     {
       "id": "~recursive/flint-latest:free",
       "canonical_slug": "~recursive/flint-latest",
@@ -958,7 +1026,6 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000003",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       },
       "top_provider": {
@@ -1420,11 +1487,11 @@
     {
       "id": "stepfun/step-5",
       "canonical_slug": "stepfun/step-5-20261130",
-      "hugging_face_id": null,
+      "hugging_face_id": "stepfun-ai/Step-5",
       "name": "StepFun: Step 5",
       "created": 1796019325,
       "description": "Step 5 is StepFun\u2019s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 Preview, it...",
-      "context_length": 1000000,
+      "context_length": 1048576,
       "architecture": {
         "modality": "text+image+video->text",
         "input_modalities": [
@@ -1452,15 +1519,21 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
+        "min_p",
+        "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
         "stop",
         "structured_outputs",
         "temperature",
+        "tool_choice",
         "tools",
+        "top_k",
         "top_logprobs",
         "top_p"
       ],
@@ -4752,7 +4825,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.01",
         "input_cache_read": "0.000000004"
       },
       "top_provider": {
@@ -6466,9 +6538,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -8413,7 +8485,6 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
-        "web_search": "0.01",
         "input_cache_read": "0.0000002"
       },
       "top_provider": {
@@ -12787,9 +12858,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000002863",
+        "prompt": "0.0000001188",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000029"
+        "input_cache_read": "0.00000012"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -13151,7 +13222,6 @@
       "pricing": {
         "prompt": "0.000008",
         "completion": "0.00004",
-        "web_search": "0.01",
         "input_cache_read": "0.0000004",
         "input_cache_write": "0.00001",
         "overrides": [
@@ -13237,7 +13307,6 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.0000001",
         "input_cache_write": "0.0000025",
         "overrides": [
@@ -13323,7 +13392,6 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000005",
-        "web_search": "0.01",
         "input_cache_read": "0.00000005",
         "input_cache_write": "0.00000125",
         "overrides": [
@@ -13410,7 +13478,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.01",
         "input_cache_read": "0.00000001",
         "input_cache_write": "0.000000125",
         "overrides": [
@@ -13738,7 +13805,7 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000051",
+        "prompt": "0.0000000505",
         "completion": "0.00000048",
         "input_cache_read": "0.000000018"
       },
@@ -14549,7 +14616,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00000425",
-        "web_search": "0.01",
         "input_cache_read": "0.00000015"
       },
       "top_provider": {
@@ -15608,10 +15674,8 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -15692,9 +15756,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000834",
-        "completion": "0.000002501",
-        "input_cache_read": "0.000000042",
+        "prompt": "0.0000007506",
+        "completion": "0.0000022509",
+        "input_cache_read": "0.0000000378",
         "overrides": [
           {
             "utc_start": 0,
@@ -16780,13 +16844,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000007",
-        "completion": "0.0000022",
-        "input_cache_read": "0.00000013"
+        "prompt": "0.0000012",
+        "completion": "0.000004",
+        "input_cache_read": "0.0000001"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -18072,9 +18136,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000002863",
+        "prompt": "0.0000001188",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000029"
+        "input_cache_read": "0.00000012"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -18648,13 +18712,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000005",
+        "prompt": "0.00000006",
         "completion": "0.00000016",
-        "input_cache_read": "0.00000001"
+        "input_cache_read": "0.00000003"
       },
       "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "context_length": 262144,
+        "max_completion_tokens": 32768,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -18810,10 +18874,10 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000095",
-        "completion": "0.000004",
+        "prompt": "0.0000019",
+        "completion": "0.000006",
         "web_search": "0.007",
-        "input_cache_read": "0.00000015"
+        "input_cache_read": "0.0000003"
       },
       "top_provider": {
         "context_length": 262144,
@@ -19553,13 +19617,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000456",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000035"
+        "prompt": "0.00000004488",
+        "completion": "0.00000013464",
+        "input_cache_read": "0.000000001428"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -19632,9 +19696,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000456",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000035"
+        "prompt": "0.00000013",
+        "completion": "0.00000023",
+        "input_cache_read": "0.000000125"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -23610,7 +23674,6 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.000006",
-        "web_search": "0.01",
         "input_cache_read": "0.0000005",
         "input_cache_write": "0",
         "overrides": [
@@ -23808,9 +23871,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000132",
-        "completion": "0.000000528",
-        "input_cache_read": "0.000000033",
+        "prompt": "0.0000000825",
+        "completion": "0.00000033",
+        "input_cache_read": "0.000000020625",
         "overrides": [
           {
             "utc_start": 0,
@@ -29058,7 +29121,6 @@
       "pricing": {
         "prompt": "0.00000075",
         "completion": "0.0000045",
-        "web_search": "0.01",
         "input_cache_read": "0.000000075"
       },
       "top_provider": {
@@ -29629,9 +29691,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000116",
-        "completion": "0.000000867",
-        "input_cache_read": "0.000000104"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "top_provider": {
         "context_length": 262144,
@@ -30448,9 +30510,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000888188",
-        "completion": "0.0000015082",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000072515",
+        "completion": "0.0000015298",
+        "input_cache_read": "0.00000021"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -37689,7 +37751,6 @@
       "pricing": {
         "prompt": "0.00000175",
         "completion": "0.000014",
-        "web_search": "0.01",
         "input_cache_read": "0.000000175"
       },
       "top_provider": {
@@ -38438,7 +38499,6 @@
       "pricing": {
         "prompt": "0.00000175",
         "completion": "0.000014",
-        "web_search": "0.01",
         "input_cache_read": "0.000000175"
       },
       "top_provider": {
@@ -39226,7 +39286,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.000000125"
       },
       "top_provider": {
@@ -40855,7 +40914,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.00000013"
       },
       "top_provider": {
@@ -41004,7 +41062,6 @@
       "pricing": {
         "prompt": "0.00000025",
         "completion": "0.000002",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       },
       "top_provider": {
@@ -45960,67 +46017,6 @@
       ]
     },
     {
-      "id": "tngtech/deepseek-r1t2-chimera",
-      "canonical_slug": "tngtech/deepseek-r1t2-chimera",
-      "hugging_face_id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
-      "name": "TNG: DeepSeek R1T2 Chimera",
-      "created": 1751986985,
-      "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI\u2019s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...",
-      "context_length": 131072,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "DeepSeek",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000002625",
-        "input_cache_read": "0.00000002"
-      },
-      "top_provider": {
-        "context_length": 131072,
-        "max_completion_tokens": 32768,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "top_k",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": "2024-07-31",
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/tngtech/deepseek-r1t2-chimera/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": true
-      }
-    },
-    {
       "id": "morph/morph-v3-large",
       "canonical_slug": "morph/morph-v3-large",
       "hugging_face_id": "",
@@ -47579,7 +47575,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000004",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       },
       "top_provider": {
@@ -47929,12 +47924,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "repetition_penalty",
         "response_format",
-        "seed",
-        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -50555,7 +50545,6 @@
       "pricing": {
         "prompt": "0.000000075",
         "completion": "0.0000003",
-        "web_search": "0.01",
         "input_cache_read": "0.0000000375"
       },
       "top_provider": {
@@ -50845,7 +50834,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.000005",
-        "web_search": "0.01",
         "input_cache_read": "0.000000625"
       },
       "top_provider": {
@@ -55832,7 +55820,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'meta', 'perplexity', 'amazon', 'x-ai', 'moonshotai', 'cohere', 'tencent', 'meta-llama', 'openrouter', 'aion-labs', '~google', 'thinkingmachines', '~openai', 'inclusionai', 'mongodb', 'sentence-transformers', 'minimax', 'sakana', '~anthropic', '~deepseek', 'xiaomi', 'morph', 'thedrummer', 'baai', 'intfloat', 'liquid', 'scaledown', 'bytedance-seed', '~z-ai', 'upstage', 'baidu', '~moonshotai', 'inference-net', 'stepfun', 'prism-ml', 'perceptron', 'relace', 'rekaai', 'particle-ai', 'thenlper', '~x-ai', 'anthracite-org', 'sao10k', 'ricursiveai', 'typesafe', 'fireworks', 'bytedance', 'reflection', 'recursive', 'tngtech', 'microsoft', 'kt', 'mancer', 'nousresearch', 'radixark', '~recursive', 'motif-technologies', 'writer', 'gryphe', 'undi95', 'elorian', 'ibm-granite', '~unbiased', 'cognitivecomputations'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'meta', 'perplexity', 'amazon', 'x-ai', 'tencent', 'cohere', 'openrouter', 'meta-llama', 'moonshotai', 'aion-labs', 'minimax', '~google', 'mongodb', 'thinkingmachines', 'inclusionai', '~openai', 'sentence-transformers', 'sakana', 'xiaomi', '~anthropic', 'morph', '~deepseek', 'intfloat', 'scaledown', 'bytedance-seed', 'upstage', 'liquid', 'baai', '~z-ai', 'thedrummer', 'prism-ml', 'thenlper', 'baidu', 'particle-ai', 'relace', 'perceptron', 'stepfun', 'rekaai', '~moonshotai', 'inference-net', 'ricursiveai', 'elorian', 'undi95', '~recursive', 'fireworks', 'sao10k', 'motif-technologies', 'writer', 'ibm-granite', '~x-ai', 'nousresearch', 'microsoft', 'typesafe', 'anthracite-org', 'radixark', '~unbiased', 'cognitivecomputations', 'recursive', 'gryphe', 'kt', 'bytedance', 'mancer', 'reflection'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
