@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2026-12-08 01:22)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2026-12-08 08:31)</div>
         </header>
 
         <div class="controls">
@@ -841,6 +841,106 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "top_k": 20
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/qwen/qwen4-35b-a3b-20261203/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [],
+        "artificial_analysis": {
+          "intelligence_index": 25,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 40,
+          "strategy_and_ops_index": 44,
+          "legal_index": 35,
+          "healthcare_and_medical_index": 34,
+          "engineering_index": 32,
+          "economics_index": 35,
+          "cyber_index": null,
+          "openness_index": 39,
+          "multilingual_index": null,
+          "decision_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "xhigh",
+          "high",
+          "low",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
+      "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+      "is_open_weight": true,
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
+      "created": 1796350868,
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Qwen",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000000039",
+        "completion": "0.00000029",
+        "input_cache_read": "0.000000002925"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -2243,10 +2343,8 @@
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
-        "response_format",
         "seed",
         "stop",
-        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
@@ -2296,9 +2394,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000012"
+        "prompt": "0.00000002475",
+        "completion": "0.000000099",
+        "input_cache_read": "0.00000001176"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -2314,6 +2412,103 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/thinkingmachines/inkling-2-mini-20261120/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [],
+        "artificial_analysis": {
+          "intelligence_index": 20,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 35,
+          "strategy_and_ops_index": 35,
+          "legal_index": 31,
+          "healthcare_and_medical_index": null,
+          "engineering_index": 28,
+          "economics_index": 33,
+          "cyber_index": null,
+          "openness_index": 39,
+          "multilingual_index": null,
+          "decision_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
+      "id": "thinkingmachines/inkling-2-mini:tee",
+      "canonical_slug": "thinkingmachines/inkling-2-mini-20261120",
+      "hugging_face_id": "thinkingmachines/Inkling-2-Mini",
+      "is_open_weight": true,
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "created": 1795227585,
+      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000000025",
+        "completion": "0.0000001",
+        "input_cache_read": "0.0000000025"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -3808,6 +4003,92 @@
           "none"
         ],
         "default_effort": "high"
+      }
+    },
+    {
+      "id": "inclusionai/ling-3.2-flash",
+      "canonical_slug": "inclusionai/ling-3.2-flash-20261113",
+      "hugging_face_id": "inclusionAI/Ling-3.2-flash",
+      "is_open_weight": true,
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "created": 1794591958,
+      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000009",
+        "input_cache_read": "0.00000006"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/inclusionai/ling-3.2-flash-20261113/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [],
+        "artificial_analysis": {
+          "intelligence_index": 33,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 45,
+          "strategy_and_ops_index": 49,
+          "legal_index": 38,
+          "healthcare_and_medical_index": 39,
+          "engineering_index": 37,
+          "economics_index": 41,
+          "cyber_index": null,
+          "openness_index": null,
+          "multilingual_index": null,
+          "decision_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true
       }
     },
     {
@@ -6276,6 +6557,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
         "min_p",
@@ -6356,6 +6638,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
         "min_p",
@@ -13624,9 +13907,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000001746",
+        "prompt": "0.0000001259",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000017"
+        "input_cache_read": "0.00000013"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -16623,8 +16906,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000356",
-        "completion": "0.0000000815",
+        "prompt": "0.0000000399",
+        "completion": "0.0000000784",
         "input_cache_read": "0.00000003"
       },
       "top_provider": {
@@ -16880,8 +17163,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000356",
-        "completion": "0.0000000815",
+        "prompt": "0.0000000399",
+        "completion": "0.0000000784",
         "input_cache_read": "0.00000003"
       },
       "top_provider": {
@@ -18929,9 +19212,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000001746",
+        "prompt": "0.0000001259",
         "completion": "0.0000044",
-        "input_cache_read": "0.00000017"
+        "input_cache_read": "0.00000013"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -25590,6 +25873,240 @@
       }
     },
     {
+      "id": "z-ai/glm-5.2:tee",
+      "canonical_slug": "z-ai/glm-5.2-20260616",
+      "hugging_face_id": "zai-org/GLM-5.2",
+      "is_open_weight": true,
+      "name": "Z.ai: GLM 5.2 (TEE)",
+      "created": 1781631930,
+      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.00000055",
+        "completion": "0.00000175",
+        "input_cache_read": "0.000000055"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65535,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "top_k": null,
+        "frequency_penalty": null,
+        "presence_penalty": null,
+        "repetition_penalty": null
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/z-ai/glm-5.2-20260616/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [
+          {
+            "arena": "agents",
+            "category": "agenticgamedev",
+            "elo": 1156,
+            "win_rate": 49.7,
+            "rank": 9
+          },
+          {
+            "arena": "agents",
+            "category": "androidnative",
+            "elo": 1157,
+            "win_rate": 52.8,
+            "rank": 24
+          },
+          {
+            "arena": "agents",
+            "category": "blender3d",
+            "elo": 983,
+            "win_rate": 36.1,
+            "rank": 20
+          },
+          {
+            "arena": "agents",
+            "category": "fullstack",
+            "elo": 1287,
+            "win_rate": 60,
+            "rank": 19
+          },
+          {
+            "arena": "agents",
+            "category": "godotgamedev",
+            "elo": 1142,
+            "win_rate": 40.1,
+            "rank": 19
+          },
+          {
+            "arena": "agents",
+            "category": "htmlslides",
+            "elo": 1076,
+            "win_rate": 49.5,
+            "rank": 15
+          },
+          {
+            "arena": "agents",
+            "category": "mobileapps",
+            "elo": 1150,
+            "win_rate": 47.4,
+            "rank": 35
+          },
+          {
+            "arena": "agents",
+            "category": "pdf",
+            "elo": 1238,
+            "win_rate": 57.5,
+            "rank": 15
+          },
+          {
+            "arena": "agents",
+            "category": "python-pptxslides",
+            "elo": 1159,
+            "win_rate": 48.3,
+            "rank": 18
+          },
+          {
+            "arena": "agents",
+            "category": "spreadsheet",
+            "elo": 1133,
+            "win_rate": 48.8,
+            "rank": 22
+          },
+          {
+            "arena": "agents",
+            "category": "webapps",
+            "elo": 1185,
+            "win_rate": 55.5,
+            "rank": 23
+          },
+          {
+            "arena": "models",
+            "category": "3d",
+            "elo": 1247,
+            "win_rate": 52.7,
+            "rank": 30
+          },
+          {
+            "arena": "models",
+            "category": "asciiart",
+            "elo": 1174,
+            "win_rate": 46.9,
+            "rank": 34
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1328,
+            "win_rate": 50.3,
+            "rank": 31
+          },
+          {
+            "arena": "models",
+            "category": "dataviz",
+            "elo": 1275,
+            "win_rate": 51.6,
+            "rank": 24
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1234,
+            "win_rate": 48.8,
+            "rank": 38
+          },
+          {
+            "arena": "models",
+            "category": "svg",
+            "elo": 1245,
+            "win_rate": 47,
+            "rank": 33
+          },
+          {
+            "arena": "models",
+            "category": "uicomponent",
+            "elo": 1271,
+            "win_rate": 54.7,
+            "rank": 30
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1323,
+            "win_rate": 49.5,
+            "rank": 29
+          }
+        ],
+        "artificial_analysis": {
+          "intelligence_index": null,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 32,
+          "strategy_and_ops_index": 30,
+          "legal_index": 29,
+          "healthcare_and_medical_index": 29,
+          "engineering_index": null,
+          "economics_index": 32,
+          "cyber_index": null,
+          "openness_index": 44,
+          "multilingual_index": null,
+          "decision_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "xhigh",
+          "high",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
       "id": "moonshotai/kimi-k2.7-code",
       "canonical_slug": "moonshotai/kimi-k2.7-code-20260612",
       "hugging_face_id": "moonshotai/Kimi-K2.7-Code",
@@ -26315,8 +26832,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.00000215",
+        "prompt": "0.00000025",
+        "completion": "0.000002",
         "input_cache_read": "0.0000001"
       },
       "top_provider": {
@@ -29667,7 +30184,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": "2027-01-31",
+      "expiration_date": null,
       "links": {
         "details": "/api/v1/models/mistralai/mistral-medium-3.5-20260430/endpoints"
       },
@@ -29762,7 +30279,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": "2027-01-31",
+      "expiration_date": null,
       "links": {
         "details": "/api/v1/models/mistralai/mistral-medium-3.5-20260430/endpoints"
       },
@@ -30578,9 +31095,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000111",
-        "completion": "0.000000835",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.00000012",
+        "completion": "0.0000009",
+        "input_cache_read": "0.000000108"
       },
       "top_provider": {
         "context_length": 262144,
@@ -31403,9 +31920,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000079782",
-        "completion": "0.000001564",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000058488",
+        "completion": "0.0000015357",
+        "input_cache_read": "0.00000022"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -32208,13 +32725,268 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000014",
-        "completion": "0.0000044",
-        "input_cache_read": "0.00000026"
+        "prompt": "0.0000008498",
+        "completion": "0.0000026708",
+        "input_cache_read": "0.00000015782"
       },
       "top_provider": {
         "context_length": 202752,
         "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "top_k": null,
+        "frequency_penalty": null,
+        "presence_penalty": null,
+        "repetition_penalty": null
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/z-ai/glm-5.1-20260406/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [
+          {
+            "arena": "models",
+            "category": "3d",
+            "elo": 1336,
+            "win_rate": 62.6,
+            "rank": 15
+          },
+          {
+            "arena": "models",
+            "category": "asciiart",
+            "elo": 1122,
+            "win_rate": 43.6,
+            "rank": 54
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1313,
+            "win_rate": 53,
+            "rank": 41
+          },
+          {
+            "arena": "models",
+            "category": "dataviz",
+            "elo": 1366,
+            "win_rate": 67,
+            "rank": 2
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1236,
+            "win_rate": 54.6,
+            "rank": 36
+          },
+          {
+            "arena": "models",
+            "category": "svg",
+            "elo": 1259,
+            "win_rate": 54.8,
+            "rank": 29
+          },
+          {
+            "arena": "models",
+            "category": "uicomponent",
+            "elo": 1292,
+            "win_rate": 54.9,
+            "rank": 21
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1309,
+            "win_rate": 52.4,
+            "rank": 38
+          },
+          {
+            "arena": "agents",
+            "category": "agenticgamedev",
+            "elo": 1109,
+            "win_rate": 49,
+            "rank": 19
+          },
+          {
+            "arena": "agents",
+            "category": "agentichtmlslides",
+            "elo": 1205,
+            "win_rate": 52,
+            "rank": 5
+          },
+          {
+            "arena": "agents",
+            "category": "agenticslides",
+            "elo": 1245,
+            "win_rate": 54.4,
+            "rank": 2
+          },
+          {
+            "arena": "agents",
+            "category": "agenticslides(html)",
+            "elo": 1204,
+            "win_rate": 51.8,
+            "rank": 5
+          },
+          {
+            "arena": "agents",
+            "category": "agenticslides(python-pptx)",
+            "elo": 1240,
+            "win_rate": 53.3,
+            "rank": 3
+          },
+          {
+            "arena": "agents",
+            "category": "androidnative",
+            "elo": 1160,
+            "win_rate": 51.6,
+            "rank": 23
+          },
+          {
+            "arena": "agents",
+            "category": "fullstack",
+            "elo": 1213,
+            "win_rate": 52.8,
+            "rank": 31
+          },
+          {
+            "arena": "agents",
+            "category": "godotgamedev",
+            "elo": 1023,
+            "win_rate": 37.9,
+            "rank": 34
+          },
+          {
+            "arena": "agents",
+            "category": "htmlslides",
+            "elo": 1073,
+            "win_rate": 48.9,
+            "rank": 16
+          },
+          {
+            "arena": "agents",
+            "category": "mobileapps",
+            "elo": 1150,
+            "win_rate": 49.8,
+            "rank": 34
+          },
+          {
+            "arena": "agents",
+            "category": "pdf",
+            "elo": 1198,
+            "win_rate": 52.2,
+            "rank": 22
+          },
+          {
+            "arena": "agents",
+            "category": "pptxslides",
+            "elo": 1241,
+            "win_rate": 53.5,
+            "rank": 3
+          },
+          {
+            "arena": "agents",
+            "category": "python-pptxslides",
+            "elo": 1258,
+            "win_rate": 54.2,
+            "rank": 5
+          },
+          {
+            "arena": "agents",
+            "category": "spreadsheet",
+            "elo": 1315,
+            "win_rate": 72.4,
+            "rank": 5
+          },
+          {
+            "arena": "agents",
+            "category": "webapps",
+            "elo": 1139,
+            "win_rate": 50.4,
+            "rank": 34
+          }
+        ],
+        "artificial_analysis": {
+          "intelligence_index": null,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": null,
+          "strategy_and_ops_index": null,
+          "legal_index": null,
+          "healthcare_and_medical_index": null,
+          "engineering_index": null,
+          "economics_index": null,
+          "cyber_index": null,
+          "openness_index": 44,
+          "multilingual_index": null,
+          "decision_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true
+      }
+    },
+    {
+      "id": "z-ai/glm-5.1:tee",
+      "canonical_slug": "z-ai/glm-5.1-20260406",
+      "hugging_face_id": "zai-org/GLM-5.1",
+      "is_open_weight": true,
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "created": 1775578025,
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
+      "context_length": 202752,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.00000085",
+        "completion": "0.00000275",
+        "input_cache_read": "0.000000085"
+      },
+      "top_provider": {
+        "context_length": 202752,
+        "max_completion_tokens": 65535,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -32465,9 +33237,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000045"
+        "prompt": "0.00000004455",
+        "completion": "0.00000016335",
+        "input_cache_read": "0.0000000125"
       },
       "top_provider": {
         "context_length": 262144,
@@ -32578,6 +33350,98 @@
         "temperature",
         "tool_choice",
         "tools",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "top_k": 64
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/google/gemma-4-26b-a4b-it-20260403/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [],
+        "artificial_analysis": {
+          "intelligence_index": 4,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 7,
+          "strategy_and_ops_index": 5,
+          "legal_index": 7,
+          "healthcare_and_medical_index": null,
+          "engineering_index": 11,
+          "economics_index": 8,
+          "cyber_index": null,
+          "openness_index": 39,
+          "multilingual_index": null,
+          "decision_index": null
+        }
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false
+      }
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:tee",
+      "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
+      "hugging_face_id": "google/gemma-4-26B-A4B-it",
+      "is_open_weight": true,
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "created": 1775227989,
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Gemma",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000000045",
+        "completion": "0.000000165",
+        "input_cache_read": "0.0000000045"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "default_parameters": {
@@ -44050,7 +44914,6 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
-        "logprobs",
         "max_tokens",
         "min_p",
         "presence_penalty",
@@ -44064,7 +44927,6 @@
         "tool_choice",
         "tools",
         "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "default_parameters": {},
@@ -45903,7 +46765,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": "2025-03-31",
-      "expiration_date": null,
+      "expiration_date": "2026-12-31",
       "links": {
         "details": "/api/v1/models/mistralai/codestral-2508/endpoints"
       },
@@ -46011,7 +46873,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": "2025-03-31",
-      "expiration_date": null,
+      "expiration_date": "2026-12-31",
       "links": {
         "details": "/api/v1/models/mistralai/codestral-2508/endpoints"
       },
@@ -46990,10 +47852,8 @@
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
-        "response_format",
         "seed",
         "stop",
-        "structured_outputs",
         "temperature",
         "top_k",
         "top_p"
@@ -47241,7 +48101,7 @@
       "name": "Mistral: Mistral Small 3.2 24B",
       "created": 1750443016,
       "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...",
-      "context_length": 256000,
+      "context_length": 131072,
       "architecture": {
         "modality": "text+image->text",
         "input_modalities": [
@@ -51697,7 +52557,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": "2023-10-31",
-      "expiration_date": null,
+      "expiration_date": "2027-01-13",
       "links": {
         "details": "/api/v1/models/openai/gpt-4o-2024-05-13/endpoints"
       },
@@ -52156,6 +53016,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_completion_tokens",
         "max_tokens",
@@ -56564,7 +57425,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'cohere', 'meta', 'perplexity', 'x-ai', 'amazon', 'tencent', 'meta-llama', 'moonshotai', 'openrouter', 'minimax', 'aion-labs', '~openai', 'thinkingmachines', 'inclusionai', 'sentence-transformers', 'mongodb', '~google', 'morph', 'sakana', '~deepseek', '~anthropic', 'xiaomi', 'scaledown', 'intfloat', 'liquid', 'thedrummer', 'bytedance-seed', '~z-ai', 'upstage', 'baai', '~moonshotai', 'baidu', 'particle-ai', 'inference-net', 'thenlper', 'prism-ml', 'stepfun', 'rekaai', 'relace', 'perceptron', '~recursive', 'bytedance', 'elorian', 'gryphe', '~unbiased', 'motif-technologies', 'ricursiveai', 'recursive', 'sao10k', 'fireworks', 'writer', 'typesafe', 'nousresearch', 'tngtech', 'kt', '~x-ai', 'cognitivecomputations', 'reflection', 'stealth', 'ibm-granite', 'radixark', 'microsoft'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'z-ai', 'mistralai', 'deepseek', 'nvidia', 'meta', 'cohere', 'perplexity', 'x-ai', 'amazon', 'tencent', 'openrouter', 'moonshotai', 'meta-llama', 'minimax', 'thinkingmachines', 'inclusionai', 'aion-labs', 'mongodb', 'sentence-transformers', '~openai', '~google', '~deepseek', 'sakana', 'xiaomi', '~anthropic', 'morph', 'liquid', 'scaledown', 'baai', 'intfloat', '~z-ai', 'bytedance-seed', 'thedrummer', 'upstage', 'baidu', 'inference-net', '~moonshotai', 'particle-ai', 'rekaai', 'thenlper', 'relace', 'prism-ml', 'perceptron', 'stepfun', 'elorian', 'tngtech', 'stealth', 'nousresearch', '~x-ai', 'cognitivecomputations', 'ricursiveai', 'fireworks', 'ibm-granite', 'recursive', '~unbiased', 'typesafe', 'kt', 'reflection', 'sao10k', 'writer', 'radixark', 'motif-technologies', 'microsoft', 'gryphe', '~recursive', 'bytedance'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
