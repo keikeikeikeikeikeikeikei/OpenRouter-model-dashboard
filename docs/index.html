@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2026-12-12 00:49)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2026-12-12 06:49)</div>
         </header>
 
         <div class="controls">
@@ -733,6 +733,169 @@
     <script>
         window.openRouterModels = {
   "text": [
+    {
+      "id": "openai/gpt-6.3-astra",
+      "canonical_slug": "openai/gpt-6.3-astra-20261211",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "OpenAI: GPT-6.3 Astra",
+      "created": 1796996550,
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "context_length": 1050000,
+      "architecture": {
+        "modality": "text+image+file+audio->text",
+        "input_modalities": [
+          "file",
+          "image",
+          "text",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "GPT",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000004",
+        "input_cache_write": "0.00001",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000016",
+            "completion": "0.00006",
+            "input_cache_read": "0.0000008",
+            "input_cache_write": "0.00002"
+          }
+        ]
+      },
+      "top_provider": {
+        "context_length": 1050000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/openai/gpt-6.3-astra-20261211/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "medium"
+      }
+    },
+    {
+      "id": "openai/gpt-6.3-astra:batch",
+      "canonical_slug": "openai/gpt-6.3-astra-20261211",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "OpenAI: GPT-6.3 Astra (batch)",
+      "created": 1796996550,
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "context_length": 1050000,
+      "architecture": {
+        "modality": "text+image+file+audio->text",
+        "input_modalities": [
+          "file",
+          "image",
+          "text",
+          "audio"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "GPT",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000005",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000008",
+            "completion": "0.00003",
+            "input_cache_read": "0.0000004",
+            "input_cache_write": "0.00001"
+          }
+        ]
+      },
+      "top_provider": {
+        "context_length": 1050000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/openai/gpt-6.3-astra-20261211/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/batches"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low"
+        ],
+        "default_effort": "medium"
+      }
+    },
     {
       "id": "meta/muse-ember-1.1:free",
       "canonical_slug": "meta/muse-ember-1.1-20261208",
@@ -2125,7 +2288,7 @@
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-10",
       "links": {
         "details": "/api/v1/models/inclusionai/lingsante-3.1-air-vl-20261126/endpoints"
       },
@@ -9285,7 +9448,7 @@
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 32768,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -14346,8 +14509,8 @@
       "id": "~openai/gpt-astra-latest",
       "canonical_slug": "~openai/gpt-astra-latest",
       "alias_target": {
-        "slug": "openai/gpt-6.2-astra",
-        "name": "OpenAI: GPT-6.2 Astra"
+        "slug": "openai/gpt-6.3-astra",
+        "name": "OpenAI: GPT-6.3 Astra"
       },
       "hugging_face_id": null,
       "is_open_weight": false,
@@ -14356,11 +14519,12 @@
       "description": "This model always redirects to the latest model in the GPT Astra family.",
       "context_length": 1050000,
       "architecture": {
-        "modality": "text+image+file->text",
+        "modality": "text+image+file+audio->text",
         "input_modalities": [
           "file",
           "image",
-          "text"
+          "text",
+          "audio"
         ],
         "output_modalities": [
           "text"
@@ -14371,6 +14535,7 @@
       "pricing": {
         "prompt": "0.000008",
         "completion": "0.00004",
+        "web_search": "0.01",
         "input_cache_read": "0.0000004",
         "input_cache_write": "0.00001",
         "overrides": [
@@ -14386,12 +14551,11 @@
       "top_provider": {
         "context_length": 1050000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "per_request_limits": null,
       "supported_parameters": [
         "include_reasoning",
-        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -14961,13 +15125,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000012",
+        "prompt": "0.00000005",
         "completion": "0.00000048",
-        "input_cache_read": "0.0000000024"
+        "input_cache_read": "0.000000018"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 393216,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -18454,13 +18618,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000196",
-        "input_cache_read": "0.000000059"
+        "prompt": "0.00000004",
+        "completion": "0.00000135",
+        "input_cache_read": "0.000000018"
       },
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 235929,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -19922,13 +20086,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000025",
-        "completion": "0.0000001",
-        "input_cache_read": "0.000000005"
+        "prompt": "0.00000005",
+        "completion": "0.00000016",
+        "input_cache_read": "0.00000001"
       },
       "top_provider": {
-        "context_length": 262144,
-        "max_completion_tokens": 235929,
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -24532,25 +24696,25 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000055",
-        "completion": "0.000033",
+        "prompt": "0.000005",
+        "completion": "0.00003",
         "web_search": "0.01",
-        "input_cache_read": "0.00000055",
-        "input_cache_write": "0.000006875",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000011",
-            "completion": "0.0000495",
-            "input_cache_read": "0.0000011",
-            "input_cache_write": "0.00001375"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       },
       "top_provider": {
         "context_length": 1050000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -27880,7 +28044,7 @@
       "top_provider": {
         "context_length": 1000000,
         "max_completion_tokens": 128000,
-        "is_moderated": false
+        "is_moderated": true
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -31817,9 +31981,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000068459",
-        "completion": "0.000001551",
-        "input_cache_read": "0.00000021"
+        "prompt": "0.00000051221",
+        "completion": "0.0000015862",
+        "input_cache_read": "0.00000022"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -32225,9 +32389,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000095",
-        "completion": "0.000004",
-        "input_cache_read": "0.00000016"
+        "prompt": "0.00000065",
+        "completion": "0.00000341",
+        "input_cache_read": "0.00000015"
       },
       "top_provider": {
         "context_length": 262144,
@@ -33136,9 +33300,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000009",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000045"
+        "prompt": "0.0000000675",
+        "completion": "0.0000002025",
+        "input_cache_read": "0.00000003375"
       },
       "top_provider": {
         "context_length": 262144,
@@ -35441,9 +35605,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000084",
-        "completion": "0.000000123",
-        "input_cache_read": "0.000000075"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "top_provider": {
         "context_length": 262144,
@@ -56634,7 +56798,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'z-ai', 'mistralai', 'deepseek', 'nvidia', 'meta', 'cohere', 'perplexity', 'x-ai', 'amazon', 'openrouter', 'moonshotai', 'meta-llama', 'aion-labs', 'minimax', 'inclusionai', 'thinkingmachines', 'tencent', 'sentence-transformers', 'mongodb', '~openai', '~google', 'sakana', '~anthropic', 'morph', 'xiaomi', '~deepseek', 'baai', 'upstage', 'scaledown', 'liquid', 'thedrummer', '~z-ai', 'bytedance-seed', 'intfloat', '~moonshotai', 'stepfun', 'thenlper', 'perceptron', 'prism-ml', 'inference-net', 'relace', 'baidu', 'rekaai', 'microsoft', 'cognitivecomputations', 'elorian', 'sao10k', 'tngtech', 'recursive', 'kt', '~unbiased', 'writer', 'motif-technologies', 'bytedance', 'reflection', 'radixark', '~recursive', 'fireworks', 'nousresearch', 'particle-ai', 'gryphe', '~x-ai', 'ricursiveai', 'ibm-granite', 'typesafe'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'z-ai', 'mistralai', 'deepseek', 'nvidia', 'meta', 'cohere', 'x-ai', 'perplexity', 'amazon', 'moonshotai', 'meta-llama', 'openrouter', 'inclusionai', 'minimax', 'aion-labs', 'thinkingmachines', '~openai', 'mongodb', 'tencent', 'sentence-transformers', '~google', 'sakana', 'morph', '~anthropic', '~deepseek', 'xiaomi', 'liquid', 'scaledown', 'bytedance-seed', 'upstage', 'intfloat', '~z-ai', 'baai', 'thedrummer', 'stepfun', 'rekaai', '~moonshotai', 'prism-ml', 'inference-net', 'baidu', 'perceptron', 'thenlper', 'relace', 'elorian', '~unbiased', 'sao10k', 'motif-technologies', 'bytedance', 'reflection', 'nousresearch', '~x-ai', 'recursive', 'kt', 'fireworks', 'particle-ai', 'radixark', 'cognitivecomputations', 'microsoft', 'gryphe', 'writer', 'ricursiveai', 'typesafe', 'tngtech', 'ibm-granite', '~recursive'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
