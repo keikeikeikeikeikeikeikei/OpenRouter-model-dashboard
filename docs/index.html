@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2026-12-16 09:38)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2026-12-16 21:03)</div>
         </header>
 
         <div class="controls">
@@ -825,6 +825,8 @@
         "stop",
         "structured_outputs",
         "temperature",
+        "tool_choice",
+        "tools",
         "top_k",
         "top_p"
       ],
@@ -1551,11 +1553,11 @@
       }
     },
     {
-      "id": "meta/muse-ember-1.1:free",
+      "id": "meta/muse-ember-1.1",
       "canonical_slug": "meta/muse-ember-1.1-20261208",
       "hugging_face_id": null,
       "is_open_weight": false,
-      "name": "Meta: Muse Ember 1.1 (free)",
+      "name": "Meta: Muse Ember 1.1",
       "created": 1796741635,
       "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
       "context_length": 1048576,
@@ -1575,13 +1577,14 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0",
-        "completion": "0"
+        "prompt": "0.00000007",
+        "completion": "0.00000035",
+        "input_cache_read": "0.000000002"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 524288,
-        "is_moderated": false
+        "max_completion_tokens": 943718,
+        "is_moderated": true
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -8541,9 +8544,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -8655,9 +8658,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000036",
-        "completion": "0.0000005",
-        "input_cache_read": "0.00000001"
+        "prompt": "0.000000045",
+        "completion": "0.00000025",
+        "input_cache_read": "0.0000000025"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -33265,9 +33268,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000061192",
-        "completion": "0.0000015028",
-        "input_cache_read": "0.00000022"
+        "prompt": "0.000000888188",
+        "completion": "0.0000015082",
+        "input_cache_read": "0.0000002"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -34072,9 +34075,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000009394",
-        "completion": "0.0000029524",
-        "input_cache_read": "0.00000017446"
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000026"
       },
       "top_provider": {
         "context_length": 202752,
@@ -34584,9 +34587,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.0000002295",
-        "input_cache_read": "0.00000003825"
+        "prompt": "0.00000009",
+        "completion": "0.00000027",
+        "input_cache_read": "0.000000045"
       },
       "top_provider": {
         "context_length": 262144,
@@ -37761,13 +37764,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.000001",
-        "input_cache_read": "0.00000005"
+        "prompt": "0.000000065",
+        "completion": "0.00000075",
+        "input_cache_read": "0.0000000325"
       },
       "top_provider": {
         "context_length": 262144,
-        "max_completion_tokens": 235929,
+        "max_completion_tokens": 131072,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -58045,7 +58048,7 @@
       "is_open_weight": false,
       "name": "Google: Lyria 4",
       "created": 1797376078,
-      "description": "",
+      "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
       "context_length": 1048576,
       "architecture": {
         "modality": "text+audio->text+audio",
@@ -58216,7 +58219,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'z-ai', 'mistralai', 'deepseek', 'nvidia', 'meta', 'cohere', 'x-ai', 'perplexity', 'amazon', 'openrouter', 'meta-llama', 'moonshotai', 'thinkingmachines', 'minimax', 'aion-labs', 'mongodb', '~openai', 'tencent', 'inclusionai', '~google', 'sentence-transformers', 'sakana', 'morph', 'scaledown', 'xiaomi', '~z-ai', '~deepseek', '~anthropic', 'liquid', 'bytedance-seed', 'intfloat', 'baai', 'thedrummer', 'upstage', 'perceptron', 'inference-net', 'prism-ml', 'thenlper', 'stepfun', 'rekaai', 'relace', 'baidu', '~moonshotai', 'fireworks', '~recursive', 'writer', 'ricursiveai', 'nousresearch', 'typesafe', 'recursive', 'juice', 'elorian', 'particle-ai', 'reflection', '~unbiased', 'bytedance', 'cognitivecomputations', 'motif-technologies', 'microsoft', 'tngtech', 'ibm-granite', '~x-ai', 'gryphe', 'radixark', 'kt', 'sao10k'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'z-ai', 'mistralai', 'deepseek', 'nvidia', 'meta', 'cohere', 'perplexity', 'amazon', 'x-ai', 'openrouter', 'meta-llama', 'moonshotai', 'aion-labs', 'thinkingmachines', 'minimax', 'sentence-transformers', 'mongodb', 'inclusionai', '~openai', 'tencent', '~google', '~z-ai', 'scaledown', '~anthropic', 'sakana', '~deepseek', 'morph', 'xiaomi', 'thedrummer', 'bytedance-seed', 'liquid', 'upstage', 'baai', 'intfloat', 'stepfun', 'thenlper', 'perceptron', 'relace', 'baidu', 'inference-net', '~moonshotai', 'prism-ml', 'rekaai', 'cognitivecomputations', 'gryphe', 'tngtech', '~recursive', 'juice', 'ricursiveai', 'fireworks', 'motif-technologies', 'bytedance', 'nousresearch', '~x-ai', 'typesafe', 'elorian', 'kt', 'writer', 'microsoft', 'recursive', 'radixark', 'particle-ai', 'reflection', '~unbiased', 'sao10k', 'ibm-granite'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
