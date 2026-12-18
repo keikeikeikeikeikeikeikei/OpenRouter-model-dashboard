@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2026-12-18 09:31)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2026-12-18 15:31)</div>
         </header>
 
         <div class="controls">
@@ -755,9 +755,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000105",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000125"
+        "prompt": "0.000000084",
+        "completion": "0.00000024",
+        "input_cache_read": "0.00000001"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -847,9 +847,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000525",
-        "completion": "0.00000015",
-        "input_cache_read": "0.00000000625"
+        "prompt": "0.000000042",
+        "completion": "0.00000012",
+        "input_cache_read": "0.000000005"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -1198,6 +1198,123 @@
       },
       "endpoints": [
         "/api/v1/batches"
+      ],
+      "benchmarks": {
+        "design_arena": [
+          {
+            "arena": "models",
+            "category": "3d",
+            "elo": 1371,
+            "win_rate": 59.8,
+            "rank": 12
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1383,
+            "win_rate": 57.9,
+            "rank": 15
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1311,
+            "win_rate": 54.1,
+            "rank": 15
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1369,
+            "win_rate": 59.9,
+            "rank": 12
+          }
+        ],
+        "artificial_analysis": {
+          "intelligence_index": 41,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 45,
+          "strategy_and_ops_index": 53,
+          "legal_index": 40,
+          "healthcare_and_medical_index": 44,
+          "engineering_index": 45,
+          "economics_index": 43,
+          "cyber_index": null,
+          "openness_index": 44,
+          "multilingual_index": null,
+          "decision_index": null,
+          "coding_agent_index": 49
+        }
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
+      "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "is_open_weight": true,
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+      "created": 1797250980,
+      "description": "DeepSeek V4.1 Flash 1214 is DeepSeek\u2019s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "DeepSeek",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.0000006",
+        "completion": "0.00000145",
+        "input_cache_read": "0.00000001"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "top_logprobs"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/deepseek/deepseek-v4.1-flash-20261214/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
       ],
       "benchmarks": {
         "design_arena": [
@@ -1750,11 +1867,12 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000002",
-        "completion": "0.00000015"
+        "prompt": "0.00000006",
+        "completion": "0.00000036",
+        "input_cache_read": "0.000000003"
       },
       "top_provider": {
-        "context_length": 500000,
+        "context_length": 1048576,
         "max_completion_tokens": 65536,
         "is_moderated": false
       },
@@ -1853,9 +1971,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000029",
-        "completion": "0.000000175",
-        "input_cache_read": "0.00000000145"
+        "prompt": "0.000000036",
+        "completion": "0.00000022",
+        "input_cache_read": "0.0000000018"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -2367,15 +2485,14 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000003",
-        "web_search": "0.012",
-        "input_cache_read": "0.00000003"
+        "prompt": "0.00000078",
+        "completion": "0.00000234",
+        "input_cache_read": "0.00000002574"
       },
       "top_provider": {
-        "context_length": 1048568,
+        "context_length": 1048576,
         "max_completion_tokens": 131072,
-        "is_moderated": true
+        "is_moderated": false
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -2458,9 +2575,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000006375",
-        "completion": "0.0000019875",
-        "input_cache_read": "0.00000002135625"
+        "prompt": "0.00000085",
+        "completion": "0.00000265",
+        "input_cache_read": "0.000000028475"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -3501,9 +3618,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000012"
+        "prompt": "0.00000002475",
+        "completion": "0.000000099",
+        "input_cache_read": "0.00000001176"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -3603,9 +3720,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000241",
-        "completion": "0.0000000965",
-        "input_cache_read": "0.0000000113993"
+        "prompt": "0.00000006",
+        "completion": "0.00000024",
+        "input_cache_read": "0.00000002838"
       },
       "top_provider": {
         "context_length": 262144,
@@ -8728,9 +8845,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -15249,9 +15366,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
@@ -15479,8 +15596,8 @@
       "id": "~deepseek/deepseek-flash-latest:tee",
       "canonical_slug": "~deepseek/deepseek-flash-latest",
       "alias_target": {
-        "slug": "deepseek/deepseek-v4.1-flash-1017",
-        "name": "DeepSeek: DeepSeek V4.1 Flash 1017"
+        "slug": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214"
       },
       "hugging_face_id": null,
       "is_open_weight": false,
@@ -15501,9 +15618,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000012",
-        "input_cache_read": "0.000000006"
+        "prompt": "0.0000006",
+        "completion": "0.00000145",
+        "input_cache_read": "0.00000001"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -18117,14 +18234,14 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000042",
-        "completion": "0.000000184",
-        "input_cache_read": "0.000000041"
+        "prompt": "0.000000074",
+        "completion": "0.00000024",
+        "input_cache_read": "0.00000002"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
+        "max_completion_tokens": 131072,
+        "is_moderated": true
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -18376,14 +18493,14 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000042",
-        "completion": "0.000000184",
-        "input_cache_read": "0.000000041"
+        "prompt": "0.000000074",
+        "completion": "0.00000024",
+        "input_cache_read": "0.00000002"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
+        "max_completion_tokens": 131072,
+        "is_moderated": true
       },
       "per_request_limits": null,
       "supported_parameters": [
@@ -19836,13 +19953,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000045",
-        "completion": "0.000003",
-        "input_cache_read": "0.0000001"
+        "prompt": "0.00000004",
+        "completion": "0.00000135",
+        "input_cache_read": "0.000000018"
       },
       "top_provider": {
-        "context_length": 1000000,
-        "max_completion_tokens": 900000,
+        "context_length": 262144,
+        "max_completion_tokens": 65536,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -20041,9 +20158,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000125",
-        "input_cache_read": "0.00000001632"
+        "prompt": "0.000000075",
+        "completion": "0.00000156",
+        "input_cache_read": "0.0000000204"
       },
       "top_provider": {
         "context_length": 262144,
@@ -20729,9 +20846,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000066",
-        "completion": "0.00000198",
-        "input_cache_read": "0.000000022",
+        "prompt": "0.00000132",
+        "completion": "0.00000396",
+        "input_cache_read": "0.000000044",
         "overrides": [
           {
             "utc_days": [
@@ -32411,9 +32528,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000012",
-        "completion": "0.0000009",
-        "input_cache_read": "0.000000108"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       },
       "top_provider": {
         "context_length": 262144,
@@ -32604,9 +32721,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000249",
-        "completion": "0.00000243",
-        "input_cache_read": "0.00000009462"
+        "prompt": "0.00000031",
+        "completion": "0.00000304",
+        "input_cache_read": "0.0000001178"
       },
       "top_provider": {
         "context_length": 262144,
@@ -33333,8 +33450,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000084347",
-        "completion": "0.0000015381",
+        "prompt": "0.000000888188",
+        "completion": "0.0000015082",
         "input_cache_read": "0.0000002"
       },
       "top_provider": {
@@ -34658,9 +34775,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.0000000765",
-        "completion": "0.0000002295",
-        "input_cache_read": "0.00000003825"
+        "prompt": "0.000000032878",
+        "completion": "0.000000120553",
+        "input_cache_read": "0.000000009225"
       },
       "top_provider": {
         "context_length": 262144,
@@ -34838,9 +34955,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000032",
-        "completion": "0.000000117",
-        "input_cache_read": "0.00000000864"
+        "prompt": "0.00000004",
+        "completion": "0.000000146",
+        "input_cache_read": "0.0000000108"
       },
       "top_provider": {
         "context_length": 262144,
@@ -35116,9 +35233,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000096",
-        "completion": "0.000000296",
-        "input_cache_read": "0.00000005664"
+        "prompt": "0.00000012",
+        "completion": "0.00000037",
+        "input_cache_read": "0.0000000708"
       },
       "top_provider": {
         "context_length": 131072,
@@ -36990,9 +37107,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000076",
-        "completion": "0.000000112",
-        "input_cache_read": "0.000000068"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       },
       "top_provider": {
         "context_length": 262144,
@@ -38050,9 +38167,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000018",
-        "completion": "0.0000015",
-        "input_cache_read": "0.000000045"
+        "prompt": "0.000000225",
+        "completion": "0.00000188",
+        "input_cache_read": "0.00000005625"
       },
       "top_provider": {
         "context_length": 262144,
@@ -45918,8 +46035,8 @@
         "input_cache_read": "0.0000001"
       },
       "top_provider": {
-        "context_length": 131072,
-        "max_completion_tokens": 32768,
+        "context_length": 262144,
+        "max_completion_tokens": 235929,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -52357,6 +52474,7 @@
         "max_tokens",
         "presence_penalty",
         "repetition_penalty",
+        "response_format",
         "seed",
         "stop",
         "structured_outputs",
@@ -58341,7 +58459,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'nvidia', 'cohere', 'meta', 'x-ai', 'amazon', 'perplexity', 'meta-llama', 'moonshotai', 'openrouter', 'thinkingmachines', 'aion-labs', 'minimax', '~openai', '~google', 'tencent', 'mongodb', 'inclusionai', 'sentence-transformers', 'scaledown', 'sakana', '~z-ai', 'xiaomi', '~deepseek', '~anthropic', 'thedrummer', 'liquid', 'upstage', 'baai', 'bytedance-seed', 'intfloat', 'morph', 'rekaai', 'perceptron', 'inference-net', 'prism-ml', 'baidu', 'thenlper', 'relace', '~moonshotai', 'stepfun', '~unbiased', 'radixark', 'typesafe', '~recursive', 'sao10k', 'recursive', 'ibm-granite', 'reflection', 'particle-ai', 'microsoft', 'motif-technologies', 'juice', 'kt', 'tngtech', '~x-ai', 'bytedance', 'cognitivecomputations', 'writer', 'elorian', 'nousresearch', 'ricursiveai', 'gryphe', 'fireworks'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'z-ai', 'mistralai', 'deepseek', 'nvidia', 'cohere', 'x-ai', 'amazon', 'perplexity', 'meta', 'meta-llama', 'moonshotai', 'openrouter', 'thinkingmachines', 'minimax', 'aion-labs', 'tencent', 'sentence-transformers', '~google', '~openai', 'inclusionai', 'mongodb', 'scaledown', 'xiaomi', '~z-ai', 'sakana', '~anthropic', '~deepseek', 'bytedance-seed', 'intfloat', 'baai', 'liquid', 'upstage', 'thedrummer', 'morph', 'perceptron', 'prism-ml', '~moonshotai', 'thenlper', 'inference-net', 'rekaai', 'relace', 'baidu', 'stepfun', 'typesafe', '~recursive', 'juice', '~unbiased', 'fireworks', 'particle-ai', 'elorian', 'ricursiveai', 'cognitivecomputations', 'radixark', 'ibm-granite', '~x-ai', 'tngtech', 'kt', 'microsoft', 'recursive', 'sao10k', 'gryphe', 'motif-technologies', 'bytedance', 'reflection', 'nousresearch', 'writer'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
