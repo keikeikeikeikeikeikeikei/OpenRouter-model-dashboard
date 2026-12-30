@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2026-12-30 09:08)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2026-12-30 15:09)</div>
         </header>
 
         <div class="controls">
@@ -771,6 +771,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -3124,9 +3125,90 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000015",
-        "completion": "0.00000006",
-        "input_cache_read": "0.0000000003"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006",
+        "overrides": [
+          {
+            "utc_days": [
+              "saturday",
+              "sunday"
+            ],
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 0,
+            "utc_end": 100,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 100,
+            "utc_end": 400,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 400,
+            "utc_end": 600,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 600,
+            "utc_end": 1000,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 1000,
+            "utc_end": 0,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          }
+        ]
       },
       "top_provider": {
         "context_length": 1048576,
@@ -3303,13 +3385,13 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000038",
-        "completion": "0.000000135",
-        "input_cache_read": "0.000000002"
+        "prompt": "0.00000005",
+        "completion": "0.00000015",
+        "input_cache_read": "0"
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 384000,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -4976,8 +5058,8 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000489",
-        "completion": "0.000001467",
+        "prompt": "0.000000467",
+        "completion": "0.000001366",
         "input_cache_read": "0.000000015"
       },
       "top_provider": {
@@ -11920,9 +12002,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000075",
+        "prompt": "0.00000015",
+        "completion": "0.0000006",
+        "input_cache_read": "0.000000015",
         "overrides": [
           {
             "utc_start": 1500,
@@ -18668,9 +18750,90 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000015",
-        "completion": "0.00000006",
-        "input_cache_read": "0.0000000003"
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006",
+        "overrides": [
+          {
+            "utc_days": [
+              "saturday",
+              "sunday"
+            ],
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 0,
+            "utc_end": 100,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 100,
+            "utc_end": 400,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 400,
+            "utc_end": 600,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 600,
+            "utc_end": 1000,
+            "prompt": "0.0000003",
+            "completion": "0.0000012",
+            "input_cache_read": "0.000000006"
+          },
+          {
+            "utc_days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "utc_start": 1000,
+            "utc_end": 0,
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000003"
+          }
+        ]
       },
       "top_provider": {
         "context_length": 1048576,
@@ -19486,6 +19649,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -36561,7 +36725,7 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000087894",
+        "prompt": "0.00000089",
         "completion": "0.0000015069",
         "input_cache_read": "0.0000002"
       },
@@ -37891,9 +38055,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000006375",
-        "completion": "0.00000019125",
-        "input_cache_read": "0.000000031875"
+        "prompt": "0.000000075",
+        "completion": "0.000000225",
+        "input_cache_read": "0.0000000375"
       },
       "top_provider": {
         "context_length": 262144,
@@ -38166,9 +38330,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000103",
-        "completion": "0.000000173",
-        "input_cache_read": "0.000000052"
+        "prompt": "0.000000079",
+        "completion": "0.000000132",
+        "input_cache_read": "0.000000039"
       },
       "top_provider": {
         "context_length": 262144,
@@ -61179,7 +61343,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'deepseek', 'z-ai', 'nvidia', 'meta', 'amazon', 'cohere', 'moonshotai', 'perplexity', 'x-ai', 'openrouter', 'meta-llama', 'tencent', 'thinkingmachines', 'aion-labs', 'minimax', '~google', '~openai', 'mongodb', 'sentence-transformers', '~z-ai', 'inclusionai', '~anthropic', 'scaledown', 'sakana', '~deepseek', 'xiaomi', '~moonshotai', 'intfloat', 'bytedance-seed', 'liquid', 'morph', 'thedrummer', 'upstage', 'baai', 'prism-ml', 'thenlper', 'inference-net', 'rekaai', 'baidu', 'prime-intellect', 'relace', 'perceptron', 'stepfun', 'particle-ai', 'recursive', 'radixark', 'motif-technologies', 'ibm-granite', '~unbiased', '~x-ai', 'bytedance', 'juice', 'fireworks', 'reflection', '~recursive', 'typesafe', 'tngtech', 'elorian', 'gryphe', 'subquadratic', 'cognitivecomputations', 'microsoft', 'ricursiveai', 'kt', 'nex-agi', 'sao10k', 'writer'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'deepseek', 'z-ai', 'meta', 'nvidia', 'amazon', 'cohere', 'perplexity', 'x-ai', 'moonshotai', 'meta-llama', 'openrouter', 'tencent', 'minimax', 'aion-labs', 'thinkingmachines', 'sentence-transformers', '~openai', '~google', 'mongodb', '~z-ai', '~deepseek', 'xiaomi', 'sakana', 'scaledown', 'inclusionai', '~anthropic', '~moonshotai', 'morph', 'bytedance-seed', 'baai', 'liquid', 'upstage', 'thedrummer', 'intfloat', 'perceptron', 'rekaai', 'inference-net', 'thenlper', 'prism-ml', 'relace', 'particle-ai', 'baidu', 'stepfun', 'prime-intellect', 'tngtech', 'kt', 'fireworks', 'radixark', '~x-ai', 'motif-technologies', '~recursive', 'juice', 'writer', 'sao10k', 'nex-agi', 'elorian', 'cognitivecomputations', 'microsoft', 'typesafe', 'gryphe', '~unbiased', 'recursive', 'bytedance', 'ibm-granite', 'ricursiveai', 'subquadratic', 'reflection'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
