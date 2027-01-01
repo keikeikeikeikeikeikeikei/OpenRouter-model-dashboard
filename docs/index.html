@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2027-01-01 21:29)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2027-01-02 03:37)</div>
         </header>
 
         <div class="controls">
@@ -733,6 +733,59 @@
     <script>
         window.openRouterModels = {
   "text": [
+    {
+      "id": "river/river-1-base",
+      "canonical_slug": "river/river-1-base-20261231",
+      "hugging_face_id": "riverai-org/River-1-Base",
+      "is_open_weight": true,
+      "name": "River: River-1 Base",
+      "created": 1798811598,
+      "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": "none"
+      },
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000005",
+        "input_cache_read": "0.0000001"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "max_tokens",
+        "seed",
+        "stop",
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/river/river-1-base-20261231/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ]
+    },
     {
       "id": "moonshotai/kimi-k3.2-flash",
       "canonical_slug": "moonshotai/kimi-k3.2-flash-20261221",
@@ -2812,9 +2865,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000084",
-        "completion": "0.00000024",
-        "input_cache_read": "0.00000001"
+        "prompt": "0.000000168",
+        "completion": "0.00000048",
+        "input_cache_read": "0.00000002"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -2934,9 +2987,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000042",
-        "completion": "0.00000012",
-        "input_cache_read": "0.000000005"
+        "prompt": "0.000000084",
+        "completion": "0.00000024",
+        "input_cache_read": "0.00000001"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -12329,9 +12382,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015",
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075",
         "overrides": [
           {
             "utc_start": 1500,
@@ -38389,9 +38442,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000032878",
-        "completion": "0.000000120553",
-        "input_cache_read": "0.000000009225"
+        "prompt": "0.0000000455",
+        "completion": "0.000000221",
+        "input_cache_read": "0.00000002275"
       },
       "top_provider": {
         "context_length": 262144,
@@ -38664,9 +38717,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000059",
-        "completion": "0.000000098",
-        "input_cache_read": "0.000000029"
+        "prompt": "0.000000079",
+        "completion": "0.000000132",
+        "input_cache_read": "0.000000039"
       },
       "top_provider": {
         "context_length": 262144,
@@ -61320,7 +61373,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'meta', 'nvidia', 'cohere', 'amazon', 'moonshotai', 'perplexity', 'x-ai', 'meta-llama', 'tencent', 'openrouter', 'minimax', 'aion-labs', 'thinkingmachines', '~google', '~z-ai', 'sentence-transformers', '~openai', 'mongodb', 'sakana', '~deepseek', 'scaledown', 'inclusionai', 'xiaomi', '~anthropic', 'liquid', 'intfloat', 'upstage', 'morph', 'thedrummer', 'baai', 'bytedance-seed', '~moonshotai', 'stepfun', 'particle-ai', 'baidu', 'perceptron', 'thenlper', 'inference-net', 'rekaai', 'relace', 'prism-ml', 'prime-intellect', 'recursive', '~unbiased', 'fireworks', 'kt', 'bytedance', 'tngtech', '~x-ai', 'motif-technologies', 'cognitivecomputations', 'gryphe', 'writer', 'elorian', '~recursive', 'typesafe', 'ibm-granite', 'ricursiveai', 'nex-agi', 'radixark', 'subquadratic', 'reflection', 'juice', 'sao10k'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'z-ai', 'mistralai', 'deepseek', 'meta', 'cohere', 'amazon', 'nvidia', 'x-ai', 'perplexity', 'moonshotai', 'tencent', 'meta-llama', 'openrouter', 'aion-labs', 'thinkingmachines', 'minimax', '~google', '~openai', 'mongodb', 'sentence-transformers', '~z-ai', 'xiaomi', 'sakana', '~deepseek', '~anthropic', 'inclusionai', 'scaledown', 'thedrummer', 'baai', 'intfloat', '~moonshotai', 'bytedance-seed', 'liquid', 'upstage', 'morph', 'particle-ai', 'baidu', 'prism-ml', 'stepfun', 'rekaai', 'inference-net', 'thenlper', 'perceptron', 'prime-intellect', 'relace', 'tngtech', 'gryphe', 'ricursiveai', '~unbiased', 'sao10k', 'radixark', 'typesafe', 'kt', 'river', 'fireworks', 'writer', 'bytedance', 'cognitivecomputations', 'subquadratic', 'motif-technologies', 'ibm-granite', 'juice', 'elorian', '~recursive', '~x-ai', 'nex-agi', 'reflection', 'recursive'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
