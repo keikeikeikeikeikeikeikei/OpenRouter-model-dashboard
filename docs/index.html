@@ -668,7 +668,7 @@
     <div class="container">
         <header>
             <h1>OpenRouter Model Pricing</h1>
-            <div class="meta">Generated from Live OpenRouter API Data (2027-01-02 13:59)</div>
+            <div class="meta">Generated from Live OpenRouter API Data (2027-01-02 19:59)</div>
         </header>
 
         <div class="controls">
@@ -16810,6 +16810,130 @@
       }
     },
     {
+      "id": "upstage/solar-mini4",
+      "canonical_slug": "upstage/solar-mini4-20260922",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Upstage: Solar Mini 4",
+      "created": 1790160358,
+      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
+      "context_length": 524288,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.00000005",
+        "completion": "0.0000002",
+        "input_cache_read": "0.000000005"
+      },
+      "top_provider": {
+        "context_length": 524288,
+        "max_completion_tokens": 131072,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/upstage/solar-mini4-20260922/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "benchmarks": {
+        "design_arena": [
+          {
+            "arena": "agents",
+            "category": "pdf",
+            "elo": 1086,
+            "win_rate": 38.2,
+            "rank": 52
+          },
+          {
+            "arena": "models",
+            "category": "3d",
+            "elo": 1015,
+            "win_rate": 22.1,
+            "rank": 123
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1168,
+            "win_rate": 28.4,
+            "rank": 118
+          },
+          {
+            "arena": "models",
+            "category": "dataviz",
+            "elo": 1119,
+            "win_rate": 31.4,
+            "rank": 103
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1040,
+            "win_rate": 25.4,
+            "rank": 122
+          },
+          {
+            "arena": "models",
+            "category": "uicomponent",
+            "elo": 1062,
+            "win_rate": 25.1,
+            "rank": 114
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1185,
+            "win_rate": 31.6,
+            "rank": 115
+          }
+        ]
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "medium"
+      }
+    },
+    {
       "id": "cohere/command-a-plus",
       "canonical_slug": "cohere/command-a-plus-05-2026",
       "hugging_face_id": "CohereLabs/command-a-plus-05-2026-bf16",
@@ -20049,9 +20173,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000024"
+        "prompt": "0.00000013",
+        "completion": "0.00000059",
+        "input_cache_read": "0.000000002"
       },
       "top_provider": {
         "context_length": 1048576,
@@ -37165,6 +37289,7 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -37181,6 +37306,7 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "default_parameters": {
@@ -38754,9 +38880,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000059",
-        "completion": "0.000000098",
-        "input_cache_read": "0.000000029"
+        "prompt": "0.000000083",
+        "completion": "0.00000014",
+        "input_cache_read": "0.000000042"
       },
       "top_provider": {
         "context_length": 262144,
@@ -61412,7 +61538,7 @@
     }
   ]
 };
-        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'mistralai', 'z-ai', 'deepseek', 'meta', 'cohere', 'nvidia', 'amazon', 'perplexity', 'moonshotai', 'x-ai', 'meta-llama', 'tencent', 'openrouter', 'aion-labs', 'minimax', 'thinkingmachines', 'mongodb', 'sentence-transformers', '~z-ai', '~openai', '~google', 'sakana', 'inclusionai', '~anthropic', 'xiaomi', '~deepseek', 'scaledown', 'intfloat', 'thedrummer', 'morph', 'liquid', 'upstage', '~moonshotai', 'bytedance-seed', 'baai', 'inference-net', 'perceptron', 'particle-ai', 'relace', 'prism-ml', 'thenlper', 'rekaai', 'baidu', 'prime-intellect', 'stepfun', 'elorian', 'radixark', 'nex-agi', 'typesafe', '~unbiased', 'subquadratic', 'gryphe', 'fireworks', '~x-ai', 'ricursiveai', 'reflection', 'river', 'writer', 'sao10k', 'tngtech', 'recursive', 'bytedance', '~recursive', 'juice', 'cognitivecomputations', 'motif-technologies', 'kt', 'ibm-granite'];
+        window.providerOptions = ['openai', 'google', 'qwen', 'anthropic', 'z-ai', 'mistralai', 'deepseek', 'meta', 'amazon', 'cohere', 'nvidia', 'perplexity', 'moonshotai', 'x-ai', 'openrouter', 'tencent', 'meta-llama', 'aion-labs', 'thinkingmachines', 'minimax', '~z-ai', 'mongodb', '~google', 'sentence-transformers', '~openai', 'upstage', 'xiaomi', 'scaledown', '~deepseek', '~anthropic', 'sakana', 'inclusionai', 'bytedance-seed', 'baai', '~moonshotai', 'liquid', 'intfloat', 'thedrummer', 'morph', 'rekaai', 'stepfun', 'perceptron', 'relace', 'inference-net', 'prime-intellect', 'baidu', 'particle-ai', 'prism-ml', 'thenlper', 'juice', 'reflection', 'sao10k', 'subquadratic', '~x-ai', 'gryphe', 'kt', 'bytedance', 'radixark', 'fireworks', 'nex-agi', 'tngtech', 'writer', 'typesafe', 'cognitivecomputations', 'elorian', 'motif-technologies', 'river', '~recursive', 'recursive', '~unbiased', 'ibm-granite', 'ricursiveai'];
         let currentTab = 'text';
         let sortKey = 'price_avg';
         let sortAsc = true;
